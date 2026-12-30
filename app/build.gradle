@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.aviglory.bot'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.aviglory.bot'
+        minSdk 24
+        targetSdk 30
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    // Decompiled sources may need dependency and code repairs before a successful build.
+    buildFeatures { buildConfig false }
+}
