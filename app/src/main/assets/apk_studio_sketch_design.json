@@ -1,0 +1,63 @@
+{
+  "appName": "AVI GUILD GLORY V1",
+  "packageName": "com.aviglory.bot",
+  "animation": {
+    "transition": "SPRING_BOUNCE",
+    "widgetMicroAnim": "PULSE",
+    "durationMs": 220,
+    "splashPulse": true,
+    "rippleGlow": true
+  },
+  "sketch": {
+    "canvasBgHex": "#FF000000",
+    "primaryAccentHex": "#FF000000",
+    "widgets": [
+      {
+        "id": "w_header",
+        "type": "CARD",
+        "title": "AVI GUILD GLORY V1",
+        "subtitle": "com.aviglory.bot",
+        "xNorm": 0.05999999865889549,
+        "yNorm": 0.07999999821186066,
+        "widthNorm": 0.8799999952316284,
+        "heightNorm": 0.20000000298023224,
+        "bgHex": "#FF121218",
+        "textHex": "#FFFFFFFF",
+        "cornerRadiusDp": 18,
+        "animation": "SLIDE_UP",
+        "blockAction": "UPDATE_APP_LABEL"
+      },
+      {
+        "id": "w_cta",
+        "type": "BUTTON",
+        "title": "Primary Action",
+        "subtitle": "Theme Accent",
+        "xNorm": 0.14000000059604645,
+        "yNorm": 0.36000001430511475,
+        "widthNorm": 0.7200000286102295,
+        "heightNorm": 0.11999999731779099,
+        "bgHex": "#FF000000",
+        "textHex": "#FF041318",
+        "cornerRadiusDp": 14,
+        "animation": "PULSE",
+        "blockAction": "SYNC_PRIMARY_COLOR"
+      },
+      {
+        "id": "w_badge",
+        "type": "BADGE",
+        "title": "PRO EDITION",
+        "subtitle": "",
+        "xNorm": 0.23999999463558197,
+        "yNorm": 0.5600000023841858,
+        "widthNorm": 0.5199999809265137,
+        "heightNorm": 0.09000000357627869,
+        "bgHex": "#FF10B981",
+        "textHex": "#FF042F2E",
+        "cornerRadiusDp": 24,
+        "animation": "GLOW",
+        "blockAction": "UNLOCK_PRO_FLAG"
+      }
+    ],
+    "strokeCount": 0
+  }
+}
